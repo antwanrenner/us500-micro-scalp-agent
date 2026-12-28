@@ -2,14 +2,14 @@
   "name": "US500 Micro-Scalp Agent",
   "short_name": "US500 Agent",
   "description": "Quantitative micro-scalping terminal for two-way 0.05% mean-reversion on US500.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#07090E",
   "theme_color": "#07090E",
   "icons": [
     {
-      "src": "/icon.svg",
+      "src": "./icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
